@@ -70,6 +70,7 @@ public class TestContainerDBConfig extends PostgreSQLContainer<TestContainerDBCo
   }
 }
 
+spring-boot-2.2.2.release
   <!--    Test dependency-->
     <dependency>
       <groupId>org.springframework.boot</groupId>
